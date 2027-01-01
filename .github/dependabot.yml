@@ -2,6 +2,7 @@ version: 2
 
 multi-ecosystem-groups:
   all-dependencies:
+    assignees: [tubededentifrice-dev]
     schedule:
       interval: "weekly"
       day: "friday"
@@ -14,8 +15,9 @@ updates:
     patterns:
       - "*"
     multi-ecosystem-group: "all-dependencies"
+    assignees: [tubededentifrice-dev]
     cooldown:
-      default-days: 7
+      default-days: 14
       include:
         - "*"
 
@@ -24,7 +26,8 @@ updates:
     patterns:
       - "*"
     multi-ecosystem-group: "all-dependencies"
+    assignees: [tubededentifrice-dev]
     cooldown:
-      default-days: 7
+      default-days: 14
       include:
         - "*"
